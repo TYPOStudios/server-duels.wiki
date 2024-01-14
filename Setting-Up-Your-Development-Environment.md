@@ -39,7 +39,7 @@ git clone git@github.com:vlondon2/server-duels.git server-duels
 3. For support of future bash script automation, update your `.bashrc` file with your preferred text editor. (I will use `nano` for this example since it's automatically installed on most Linux machines)
 
 ```
-sudo nano /home/$USER/.bashrc (You will be prompted for the machine's password since we are opening the file with root permissions (sudo))
+sudo nano /home/$USER/.bashrc 
 ```
 
 4. Add the following values to the bottom of your `.bashrc` file
