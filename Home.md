@@ -5,5 +5,6 @@ Server Duels is a Discord Bot that allow you to have turn-based combat with frie
 # Developers
 
 [Setting up Your Developer Environment](https://github.com/vlondon2/server-duels/wiki/Setting-Up-Your-Development-Environment)
+
 [Contributing to Server Duels]()
 
