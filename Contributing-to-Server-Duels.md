@@ -1,0 +1,1 @@
+This wiki page is intended to walk developers through the process of contributing to Server Duels. This will walk you through everything from staging changes to creating a pull request to be merged into our development branch.
