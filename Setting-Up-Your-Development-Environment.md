@@ -33,7 +33,7 @@ mkdir dev
 
 ```
 cd /home/$USER/dev
-git clone git@github.com:vlondon2/server-duels.git server-duels
+git clone git@github.com:domhankle/server-duels.git server-duels
 ```
 
 3. For support of future bash script automation, update your `.bashrc` file with your preferred text editor. (I will use `nano` for this example since it's automatically installed on most Linux machines)
