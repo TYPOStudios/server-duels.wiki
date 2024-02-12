@@ -1,6 +1,6 @@
 This wiki page is intended to walk developers through the process of contributing to Server Duels. This will walk you through everything from staging changes to creating a pull request to be merged into our `development` branch.
 
-## Create Your Feature Branch
+### Create Your Feature Branch
 First create a feature branch off of `development`. The branch name should be prepended with the developer's name and the associated JIRA item's number.
 
 ```
