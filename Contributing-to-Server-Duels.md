@@ -1,6 +1,6 @@
 This wiki page is intended to walk developers through the process of contributing to Server Duels. This will walk you through everything from staging changes to creating a pull request to be merged into our `development` branch.
 
-### Create Your Feature Branch
+# Create Your Feature Branch
 First create a feature branch off of `development`. The branch name should be prepended with the developer's name and the associated JIRA item's number.
 
 ```
@@ -14,7 +14,7 @@ You will need to publish this branch the first time you push up commits on it to
 git push --set-upstream origin dom-DUELS-10-short-title-of-feature
 ```
 
-### Commits
+# Commits
 
 As you reach stopping points throughout development of your features, you will be making commits to your feature branch and pushing them up to the remote repository. All commit messages should follow the template below:
 
@@ -28,7 +28,7 @@ DUELS-####
 
 The important part to take note of is including the JIRA item ID in the commit message, represented by the `DUELS-####` line in the template above.
 
-### Pull Requests
+# Pull Requests
 
 Once you've finished developing this feature, open a pull request to merge your feature branch into `development`. This will require one approving review from one of the other developers of Server Duels. All pull requests **must** target `development`, pull requests that target `main` are reserved for release pull requests.
 
