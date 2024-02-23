@@ -39,7 +39,7 @@ mkdir dev
 
 ```
 cd /home/$USER/dev
-git clone git@github.com:domhankle/server-duels.git server-duels
+git clone git@github.com:TYPOStudios/server-duels.git server-duels
 ```
 
 This is now where the setup becomes either automatic or manual.
