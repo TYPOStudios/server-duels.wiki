@@ -18,7 +18,7 @@ In addition to creating the release branch, a changelog should be drafted and po
 Lastly, a developer will be assigned to build an original "release candidate" from the source code on the release branch. The release candidate binaries should be posted in the Server Duels text channel of the TYPO Studios Discord once built. A wiki page is yet to be established with further detail on building the "release candidate". It will be linked here once it is created.
 
 # Phase 3 - Testing
-Arguably the most important phase of a release, developers will now undergo the responsibility of trying to break the latest version of Server Duels. Developers should conduct all of their tests from the latest release candidate. 
+Arguably the most important phase of a release, developers will now undergo the process of trying to break the latest version of Server Duels. Developers should conduct all of their tests from the latest release candidate. 
 
 Tests are created and associated with each JIRA ticket completed during the _Development_ phase. These tests should be created in Testiny and linked in all pull requests during the _Development_ phase. A wiki page on creating Testiny test cases will be available soon and linked here when created. Testiny will have all of these tests organized into test cases that developers can access and record whether or not they pass or fail. All failing test cases **must** have associated JIRA tickets created for them and linked in the comment section of the test case.
 
