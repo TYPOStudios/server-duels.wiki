@@ -1,5 +1,5 @@
 # Introduction
-This wiki page is intended to guide developers through the process of a release in Server Duels. We will go through every step of the process starting from a completely new JIRA board to a complete release merged into the `main` branch. The ultimate goal is to have Server Duels releases occur quarterly (every 3 months). However, TYPO Studios recognizes this is not always possible, so consider the quarterly timeline to be a _very_ soft deadline.
+This wiki page is intended to guide developers through the process of a release in Server Duels. We will go through every step of the process starting from a completely new JIRA board to a complete release merged into the `main` branch. The ultimate goal is to have Server Duels releases occur quarterly (every 3 months). However, TYPO Studios recognizes this is not always possible, so consider the quarterly timeline to have a _very_ soft deadline.
 
 Another quick note is the term _release_ and _sprint_ should be considered synonymous while reading this article. They will be utilized interchangeably throughout the wiki.
 
