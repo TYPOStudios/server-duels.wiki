@@ -8,3 +8,5 @@ Please refer to wiki pages that relate to your needs, desires, and roles below.
 
 [Contributing to Server Duels](https://github.com/TYPOStudios/server-duels/wiki/Contributing-to-Server-Duels)
 
+[Release Procedure](https://github.com/TYPOStudios/server-duels/wiki/Release-Procedure)
+
