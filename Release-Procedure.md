@@ -4,7 +4,7 @@ This wiki page is intended to guide developers through the process of a release 
 Another quick note is the term _release_ and _sprint_ should be considered synonymous while reading this article. They will be utilized interchangeably throughout the wiki.
 
 # Phase 1 - Development
-This phase of a release involves Server Duels developers updating the product with new features and bug fixes. Developers will have assigned tasks on a JIRA board for each release, and the release is considered _code ready_* whenever all JIRA tickets have been set to `MERGED` status in their associated sprint board.
+This phase of a release involves Server Duels developers updating the product with new features and bug fixes. Developers will have assigned tasks on a JIRA board for each release, and the release is considered _code ready_* whenever all JIRA tickets have been set to `MERGED` status.
 
 I say _code ready_ with an * because it is very likely developers will have more coding to do during the testing phase unless miraculously no bugs are discovered.
 
