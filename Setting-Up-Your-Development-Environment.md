@@ -1,3 +1,5 @@
+# Introduction
+
 This wiki page is for developers contributing to Server Duels. This is a guide for how developers should set up their development environments and what tools they need to have installed in order to contribute to this project.
 
 # Prerequisites
@@ -6,19 +8,11 @@ First thing's first, contributing to Server Duels will be easiest on a Linux mac
 
 [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install)
 
-External technologies required for Server Duels development include the following...
+Since Server Duels is a Discord bot, evidently you will need a Discord account as well. It is recommended to download Discord and use the installed version on your machine rather than it's web interface for development, but either will work.
 
-```
-python3
-pip
-```
+[Download Discord](https://discord.com/download)
 
-Python modules required for Server Duels development include the following...
-
-```
-poetry.py
-discord.py
-```
+[Create Your Discord Account](https://discord.com/register)
 
 Lastly, you will need a configured SSH key on your GitHub account in order to properly clone the Server Duels repository onto your Linux machine. If you are working in Windows, you can utilize the HTTPS link to clone the repository.
 
@@ -26,7 +20,7 @@ Lastly, you will need a configured SSH key on your GitHub account in order to pr
 
 # Setup
 
-You can either setup your environment manually or use the bash scripts provided in the `scripts` directory of the Server Duels repository. It is recommended to use the `env_setup.sh` script, but the manual directions will be provided for those who insist otherwise. There is some initial manual work needed either way including creation of a `dev` directory and cloning the repository.
+You can either setup your environment manually or use the bash scripts provided in the `scripts` directory of the Server Duels repository. It is recommended to use the `env_setup.sh` script, but the manual directions will be provided for those who insist otherwise. There is some initial manual work needed either way including creation of a `dev` directory, cloning the repository, and retrieving a Discord bot token.
 
 1. Create a `dev` directory in your `/home/$USER` directory if you do not already own one.
 
@@ -41,6 +35,12 @@ mkdir dev
 cd /home/$USER/dev
 git clone git@github.com:TYPOStudios/server-duels.git server-duels
 ```
+
+3. Navigate to the [Discord Developer Portal Applications Tab](https://discord.com/developers/applications), sign in with your Discord account credentials, and select the `New Application` button.
+
+4. Name the application something along the lines of `{Your Name}'s Server Duels Bot`.
+
+5. Navigate to the `OAuth2` tab and select the `Reset Secret` button. Take note of the Discord token that appears and where this is, we will be using this in future steps.
 
 This is now where the setup becomes either automatic or manual.
 
