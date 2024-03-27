@@ -32,6 +32,6 @@ This stage of the release should be relatively short and consists of updating th
 After the release pull request is approved, a GitHub administrator should create a new _release_ tag for the GitHub repository with an associated version number and changelog.
 
 # Phase 5 - Post Release
-There is some cleanup to be done after the release branch has been merged into the `main` branch and published on the GitHub repository. A pull request needs to be opened to merge `main` into `development`. This PR should be approved and merged before development continues on the next release.
+There is some cleanup to be done after the release branch has been merged into the `main` branch and published on the GitHub repository. A pull request needs to be opened to merge `main` into `development`.
 
 Lastly, the JIRA sprint board should be marked as `completed` and a new one should be created for the next release. Any JIRA tickets in the backlog scheduled for the next release will then be dragged into the new board. Then, it is time for a senior developer to start the next sprint and the whole release process starts all over again!
