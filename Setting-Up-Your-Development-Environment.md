@@ -40,7 +40,7 @@ git clone git@github.com:TYPOStudios/server-duels.git server-duels
 
 4. Name the application something along the lines of `{Your Name}'s Server Duels Bot`.
 
-5. Navigate to the `OAuth2` tab and select the `Reset Secret` button. Take note of the Discord token that appears, we will be using this in future steps.
+5. Navigate to the `Bot` tab and select the `Reset Token` button. Take note of the Discord token that appears, we will be using this in future steps.
 
 This is now where the setup becomes either automatic or manual.
 
