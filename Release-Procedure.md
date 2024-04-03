@@ -15,7 +15,7 @@ After all outstanding pull requests have been merged into `development`, the ass
 
 In addition to creating the release branch, a changelog should be drafted and posted in the Server Duels text channel in the TYPO Studios Discord. Developers should make suggestions on the proposed changelog and edit it as necessary.
 
-Lastly, a developer will be assigned to build an original "release candidate" from the source code on the release branch. The release candidate binaries should be posted in the Server Duels text channel of the TYPO Studios Discord once built. A wiki page is yet to be established with further detail on building the "release candidate". It will be linked here once it is created.
+Lastly, a developer will be assigned to [build an original release candidate](https://github.com/TYPOStudios/server-duels/wiki/Creating-a-Release-Candidate) from the source code on the release branch. The release candidate binaries should be posted in the Server Duels text channel of the TYPO Studios Discord once built. 
 
 # Phase 3 - Testing
 Arguably the most important phase of a release, developers will now undergo the process of trying to break the latest version of Server Duels. Developers should conduct all of their tests from the latest release candidate. 
